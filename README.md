@@ -1,4 +1,4 @@
-# Monitor de dados EUR/USD
+# Monitor EUR/USD
 
 Projeto educacional de processamento de séries temporais financeiras com Python. Consulta dados OHLC da API Twelve Data e identifica padrões por regras determinísticas.
 
@@ -18,8 +18,8 @@ Projeto educacional de processamento de séries temporais financeiras com Python
 ## Execução
 
 ```bash
-git clone https://github.com/TheLastRenato/projectone.git
-cd projectone
+git clone https://github.com/TheLastRenato/monitor-eurusd.git
+cd monitor-eurusd
 python -m pip install pandas requests
 ```
 
